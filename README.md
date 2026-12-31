@@ -63,6 +63,7 @@ DataKeep is one of four skills built together, on the same method spine:
 - **CodeLine** — Programming: the machinery — how code is born, is controlled, runs, and is assembled into an application.
 - **DataKeep** — Back-end: where data lives with guarantees, and through which everything goes live.
 - **GlassData** — Front-end: the interface — whole websites that present data, with tables, charts, and panels as the core.
+- **VivoPlant** — The complete package: the four together, mounted and checked against each other. (repository: `emerson-luokeer/vivoplant` on GitHub · on Agensi as *VivoPlant*)
 
 Each one is complete on its own. Together, they hand work to each other through declared contracts — and the map keeps the whole set visible. The sisters' own showcases open here as each one is published. Read in priority order, the set runs **CodeLine → VivoMap → DataKeep → GlassData** — and together the four form **VivoPlant**, the complete set.
 
