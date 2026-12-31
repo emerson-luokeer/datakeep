@@ -2,6 +2,8 @@
 
 **Where data lives with guarantees, and through which everything goes live: a data model designed before any API, security proven by executed tests, publishing by merge.**
 
+**Get the complete edition on Agensi:** [https://agensi.io/skills/datakeep](https://agensi.io/skills/datakeep)
+
 ## In plain words
 
 Most data layers built with an AI agent fail quietly, and the failure is discovered late. The database was born from clicks in a panel, and no migration can reproduce it. Row-level security is "enabled" — with a permissive policy written to make it work, which is the same as disabled, plus a false sense of safety. The deploy leaves from the folder of whoever built it. And the backup exists on paper and was never restored.
